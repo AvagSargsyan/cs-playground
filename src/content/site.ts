@@ -6,10 +6,8 @@ export const SITE = {
   phoneDisplay: '+374 77 063 645',
   linkedin: 'https://www.linkedin.com/in/avag-sargsyan/',
   github: 'https://github.com/AvagSargsyan/cs-playground',
-  school: 'UWC Dilijan',
-  role: 'Computer Science Teacher',
   year: 2026,
 } as const
 
-/** Formal wording, used in the footer and page metadata. */
-export const DEMO_NOTICE = `Built by ${SITE.author} for demo purposes for ${SITE.school}. Not an official ${SITE.school} website.`
+/** Short notice used in the footer. */
+export const DEMO_NOTICE = `${SITE.name} is a demo project by ${SITE.author}.`

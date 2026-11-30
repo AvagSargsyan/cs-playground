@@ -28,21 +28,21 @@
   opacity: 0.45;
 }
 .primary {
-  background: var(--uwc-blue);
+  background: var(--accent-blue);
   color: #fff;
   box-shadow: 0 1px 2px rgba(0, 60, 100, 0.25);
 }
 .primary:hover:not(:disabled) {
-  background: var(--uwc-blue-dark);
+  background: var(--accent-blue-dark);
   color: #fff;
 }
 .secondary {
-  background: var(--uwc-blue-tint);
-  color: var(--uwc-blue-dark);
+  background: var(--accent-blue-tint);
+  color: var(--accent-blue-dark);
 }
 .secondary:hover:not(:disabled) {
   background: #d7e7f3;
-  color: var(--uwc-blue-dark);
+  color: var(--accent-blue-dark);
 }
 .ghost {
   background: var(--surface);
@@ -57,7 +57,7 @@
   color: var(--ink-heading);
 }
 .onDark:hover:not(:disabled) {
-  background: var(--uwc-blue-tint);
+  background: var(--accent-blue-tint);
 }
 .small {
   min-height: 36px;
@@ -87,12 +87,12 @@
   white-space: nowrap;
 }
 .chipDemo {
-  background: var(--uwc-blue-tint);
-  color: var(--uwc-blue-dark);
+  background: var(--accent-blue-tint);
+  color: var(--accent-blue-dark);
 }
 .chipIb {
-  background: var(--uwc-blue-tint);
-  color: var(--uwc-blue-dark);
+  background: var(--accent-blue-tint);
+  color: var(--accent-blue-dark);
 }
 .chipSuccess {
   background: var(--color-success-bg);
@@ -109,7 +109,7 @@
   padding: var(--space-4) var(--space-5);
   border-radius: var(--radius);
   background: var(--surface-alt);
-  box-shadow: inset 4px 0 0 var(--uwc-blue);
+  box-shadow: inset 4px 0 0 var(--accent-blue);
 }
 .callout > :last-child {
   margin-bottom: 0;
@@ -125,24 +125,24 @@
   color: var(--ink-heading);
 }
 .callout-info {
-  box-shadow: inset 4px 0 0 var(--uwc-blue);
-  background: var(--uwc-blue-tint);
+  box-shadow: inset 4px 0 0 var(--accent-blue);
+  background: var(--accent-blue-tint);
 }
 .callout-didyouknow {
   box-shadow: inset 4px 0 0 var(--tile-yellow);
   background: #fff7dc;
 }
 .callout-warning {
-  box-shadow: inset 4px 0 0 var(--uwc-raspberry);
-  background: var(--uwc-raspberry-tint);
+  box-shadow: inset 4px 0 0 var(--accent-raspberry);
+  background: var(--accent-raspberry-tint);
 }
 .callout-tip {
-  box-shadow: inset 4px 0 0 var(--uwc-teal);
-  background: var(--uwc-teal-tint);
+  box-shadow: inset 4px 0 0 var(--accent-teal);
+  background: var(--accent-teal-tint);
 }
 .callout-predict {
-  box-shadow: inset 4px 0 0 var(--uwc-orange);
-  background: var(--uwc-orange-tint);
+  box-shadow: inset 4px 0 0 var(--accent-orange);
+  background: var(--accent-orange-tint);
 }
 
 /* ---------------- Card ---------------- */
@@ -181,7 +181,7 @@
 }
 .tab[aria-selected='true'] {
   background: var(--surface);
-  color: var(--uwc-blue-dark);
+  color: var(--accent-blue-dark);
   box-shadow: 0 1px 3px rgba(27, 30, 35, 0.12);
 }
 
@@ -206,7 +206,7 @@
   color: var(--ink-muted);
 }
 .segment[aria-pressed='true'] {
-  background: var(--uwc-blue);
+  background: var(--accent-blue);
   color: #fff;
 }
 
@@ -219,7 +219,7 @@
 }
 .progressFill {
   height: 100%;
-  background: var(--uwc-teal);
+  background: var(--accent-teal);
   border-radius: var(--radius-pill);
   transition: width 0.4s ease;
 }
@@ -239,8 +239,8 @@
 .spinner {
   width: 22px;
   height: 22px;
-  border: 3px solid var(--uwc-blue-tint);
-  border-top-color: var(--uwc-blue);
+  border: 3px solid var(--accent-blue-tint);
+  border-top-color: var(--accent-blue);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }

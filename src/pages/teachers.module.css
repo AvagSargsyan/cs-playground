@@ -14,7 +14,7 @@
   margin: 0 0 var(--space-2);
   font-size: 0.88rem;
   font-weight: 600;
-  color: var(--module-color, var(--uwc-teal));
+  color: var(--module-color, var(--accent-teal));
 }
 .title {
   font-size: clamp(2rem, 5vw, 2.8rem);
@@ -212,7 +212,7 @@
 .planTime {
   font-weight: 600;
   font-size: 0.88rem;
-  color: var(--module-color, var(--uwc-teal));
+  color: var(--module-color, var(--accent-teal));
   font-variant-numeric: tabular-nums;
 }
 .planTitle {

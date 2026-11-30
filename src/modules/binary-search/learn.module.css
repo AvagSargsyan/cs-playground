@@ -26,7 +26,7 @@
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: var(--module-color, var(--uwc-teal));
+  background: var(--module-color, var(--accent-teal));
   color: #fff;
   font-size: 0.78rem;
 }

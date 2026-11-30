@@ -88,14 +88,14 @@
   white-space: nowrap;
 }
 .frame-calling {
-  background: var(--uwc-blue-tint);
-  box-shadow: inset 3px 0 0 var(--uwc-blue);
+  background: var(--accent-blue-tint);
+  box-shadow: inset 3px 0 0 var(--accent-blue);
 }
 .frame-calling .frameStatus {
-  color: var(--uwc-blue-dark);
+  color: var(--accent-blue-dark);
 }
 .frame-base-case {
-  background: var(--uwc-teal-tint);
+  background: var(--accent-teal-tint);
   box-shadow: inset 3px 0 0 var(--state-base);
 }
 .frame-base-case .frameStatus {
@@ -109,7 +109,7 @@
   color: var(--tile-purple);
 }
 .frameActive {
-  outline: 2px solid var(--module-color, var(--uwc-blue));
+  outline: 2px solid var(--module-color, var(--accent-blue));
   outline-offset: 1px;
 }
 
@@ -239,14 +239,14 @@
   box-shadow: inset 0 3px 0 transparent;
 }
 .overflowCrashed {
-  box-shadow: inset 0 3px 0 var(--uwc-raspberry);
+  box-shadow: inset 0 3px 0 var(--accent-raspberry);
 }
 .overflowFrame {
   flex: none;
   height: 22px;
   padding: 0 var(--space-3);
   border-radius: 6px;
-  background: var(--uwc-raspberry-tint);
+  background: var(--accent-raspberry-tint);
   font-family: var(--font-code);
   font-size: 0.76rem;
   line-height: 22px;
@@ -261,7 +261,7 @@
   margin: 0;
   padding: var(--space-3) var(--space-4);
   border-radius: var(--radius-sm);
-  background: var(--uwc-raspberry-tint);
+  background: var(--accent-raspberry-tint);
   font-family: var(--font-code);
   font-size: 0.85rem;
   color: #8f1d40;
@@ -303,7 +303,7 @@
   box-shadow: inset 0 0 0 2px var(--module-color, var(--tile-purple));
 }
 .miniBase {
-  background: var(--uwc-teal-tint);
+  background: var(--accent-teal-tint);
 }
 .miniOut {
   margin-top: 4px;
@@ -345,7 +345,7 @@
   margin-top: var(--space-4);
   padding: var(--space-3) var(--space-4);
   border-radius: var(--radius-sm);
-  background: var(--uwc-blue-tint);
+  background: var(--accent-blue-tint);
 }
 .reveal > :last-child {
   margin-bottom: 0;

@@ -36,22 +36,22 @@
 }
 /* The active search range is drawn as a tinted band with rounded ends, so it reads as a bracket. */
 .slotRange {
-  background: var(--uwc-blue-tint);
+  background: var(--accent-blue-tint);
 }
 .slotRangeStart {
   border-top-left-radius: 10px;
   border-bottom-left-radius: 10px;
-  box-shadow: inset 3px 0 0 var(--uwc-blue);
+  box-shadow: inset 3px 0 0 var(--accent-blue);
 }
 .slotRangeEnd {
   border-top-right-radius: 10px;
   border-bottom-right-radius: 10px;
-  box-shadow: inset -3px 0 0 var(--uwc-blue);
+  box-shadow: inset -3px 0 0 var(--accent-blue);
 }
 .slotRangeStart.slotRangeEnd {
   box-shadow:
-    inset 3px 0 0 var(--uwc-blue),
-    inset -3px 0 0 var(--uwc-blue);
+    inset 3px 0 0 var(--accent-blue),
+    inset -3px 0 0 var(--accent-blue);
 }
 .index {
   font-size: 0.7rem;
@@ -71,7 +71,7 @@
   border-radius: 8px;
 }
 .cellButton:hover .cell {
-  box-shadow: inset 0 0 0 2px var(--uwc-blue);
+  box-shadow: inset 0 0 0 2px var(--accent-blue);
 }
 .cell {
   position: relative;
@@ -100,17 +100,17 @@
   font-size: min(0.95rem, calc(var(--cell) * 0.4));
 }
 .cell-range {
-  box-shadow: inset 0 0 0 1.5px var(--uwc-blue);
+  box-shadow: inset 0 0 0 1.5px var(--accent-blue);
 }
 .cell-mid,
 .cell-current {
-  background: var(--uwc-orange);
+  background: var(--accent-orange);
   /* Dark text: white on orange is below 4.5:1. */
   color: var(--on-orange);
   box-shadow: none;
 }
 .cell-found {
-  background: var(--uwc-teal);
+  background: var(--accent-teal);
   color: #fff;
   box-shadow: none;
 }
@@ -130,8 +130,8 @@
   height: 18px;
   border-radius: 50%;
   background: var(--surface);
-  color: var(--uwc-teal);
-  box-shadow: 0 0 0 1.5px var(--uwc-teal);
+  color: var(--accent-teal);
+  box-shadow: 0 0 0 1.5px var(--accent-teal);
   font-size: 0.7rem;
 }
 .markers {
@@ -152,10 +152,10 @@
 }
 .marker-L,
 .marker-R {
-  background: var(--uwc-blue);
+  background: var(--accent-blue);
 }
 .marker-M {
-  background: var(--uwc-orange);
+  background: var(--accent-orange);
   color: var(--on-orange);
 }
 
@@ -165,8 +165,8 @@
   width: 18px;
   height: 18px;
   border-radius: 5px;
-  background: var(--uwc-blue-tint);
-  box-shadow: inset 0 0 0 1.5px var(--uwc-blue);
+  background: var(--accent-blue-tint);
+  box-shadow: inset 0 0 0 1.5px var(--accent-blue);
 }
 
 /* ---------------- Learn helpers ---------------- */
@@ -217,8 +217,8 @@
   font-size: 0.9rem;
 }
 .halving li:last-child {
-  background: var(--uwc-teal-tint);
-  box-shadow: inset 0 0 0 1.5px var(--uwc-teal);
+  background: var(--accent-teal-tint);
+  box-shadow: inset 0 0 0 1.5px var(--accent-teal);
   font-weight: 700;
 }
 
@@ -266,7 +266,7 @@
   position: absolute;
   top: 0;
   bottom: 0;
-  background: var(--uwc-blue);
+  background: var(--accent-blue);
   border-radius: var(--radius-pill);
   transition:
     left 0.3s,
@@ -313,7 +313,7 @@
 .error {
   margin: 0;
   font-size: 0.85rem;
-  color: var(--uwc-raspberry);
+  color: var(--accent-raspberry);
   font-weight: 500;
 }
 .targetInput {
@@ -477,14 +477,14 @@
   margin: 0;
   padding: var(--space-3) var(--space-4);
   border-radius: var(--radius-sm);
-  background: var(--uwc-blue-tint);
+  background: var(--accent-blue-tint);
   font-weight: 500;
 }
 .runHint {
   margin: 0;
   padding: var(--space-3) var(--space-4);
   border-radius: var(--radius-sm);
-  background: var(--uwc-raspberry-tint);
+  background: var(--accent-raspberry-tint);
   font-size: 0.92rem;
 }
 .runActions {

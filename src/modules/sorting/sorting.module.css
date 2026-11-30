@@ -18,7 +18,7 @@
   gap: 6px;
   padding: 2px 10px;
   border-radius: var(--radius-pill);
-  background: var(--uwc-orange-tint);
+  background: var(--accent-orange-tint);
   color: #a63a0f;
   font-weight: 600;
 }
@@ -64,7 +64,7 @@
   background: var(--state-swap);
 }
 .st-candidate {
-  background: var(--uwc-blue);
+  background: var(--accent-blue);
 }
 .st-sorted {
   background: var(--state-sorted);
@@ -78,13 +78,13 @@
   color: var(--text-orange);
 }
 .mk-swap {
-  color: var(--uwc-raspberry);
+  color: var(--accent-raspberry);
 }
 .mk-candidate {
-  color: var(--uwc-blue);
+  color: var(--accent-blue);
 }
 .mk-sorted {
-  color: var(--uwc-teal);
+  color: var(--accent-teal);
 }
 .value {
   font-size: 0.8rem;
@@ -355,10 +355,10 @@
   font-size: 0.95rem;
 }
 .moveRight {
-  background: var(--uwc-teal-tint);
+  background: var(--accent-teal-tint);
 }
 .moveWrong {
-  background: var(--uwc-raspberry-tint);
+  background: var(--accent-raspberry-tint);
 }
 .progressLine {
   font-size: 0.88rem;
@@ -394,7 +394,7 @@
   background: var(--state-compare);
 }
 .pickKey span:first-child {
-  background: var(--uwc-orange);
+  background: var(--accent-orange);
 }
 .replay {
   margin-bottom: var(--space-4);
@@ -426,21 +426,21 @@
   cursor: pointer;
 }
 .option input {
-  accent-color: var(--uwc-blue);
+  accent-color: var(--accent-blue);
   width: 18px;
   height: 18px;
   flex: none;
 }
 .optionPicked {
-  box-shadow: inset 0 0 0 2px var(--uwc-blue);
+  box-shadow: inset 0 0 0 2px var(--accent-blue);
 }
 .optionRight {
-  box-shadow: inset 0 0 0 2px var(--uwc-teal);
-  background: var(--uwc-teal-tint);
+  box-shadow: inset 0 0 0 2px var(--accent-teal);
+  background: var(--accent-teal-tint);
 }
 .optionWrong {
-  box-shadow: inset 0 0 0 2px var(--uwc-raspberry);
-  background: var(--uwc-raspberry-tint);
+  box-shadow: inset 0 0 0 2px var(--accent-raspberry);
+  background: var(--accent-raspberry-tint);
 }
 .traceList {
   margin: 0;

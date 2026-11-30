@@ -63,7 +63,7 @@ a {
   text-underline-offset: 3px;
 }
 a:hover {
-  color: var(--uwc-blue-dark);
+  color: var(--accent-blue-dark);
 }
 
 code,
@@ -111,7 +111,7 @@ textarea {
 }
 
 ::selection {
-  background: var(--uwc-blue-tint);
+  background: var(--accent-blue-tint);
 }
 
 .container {
@@ -141,7 +141,7 @@ textarea {
   font-family: var(--font-heading);
   font-weight: 600;
   font-size: 0.9rem;
-  color: var(--uwc-teal);
+  color: var(--accent-teal);
   margin: 0 0 var(--space-2);
 }
 
@@ -155,7 +155,7 @@ textarea {
   left: var(--space-2);
   top: -100px;
   z-index: 100;
-  background: var(--uwc-blue);
+  background: var(--accent-blue);
   color: #fff;
   padding: var(--space-2) var(--space-4);
   border-radius: var(--radius-sm);

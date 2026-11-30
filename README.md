@@ -1,10 +1,8 @@
 # CS Playground
 
-**Interactive computer science lessons for students aged 15–18.** Built for demo purposes for UWC Dilijan.
+**Interactive computer science lessons for students aged 15–18.** A demo project by Avag Sargsyan.
 
 **Live demo:** https://cs-playground-demo.vercel.app
-
-> This is a demo project. It is **not** an official UWC Dilijan website.
 
 ## What it teaches
 

@@ -34,7 +34,7 @@ export function About() {
         <h2 id="author" className={s.contactName}>
           {SITE.author}
         </h2>
-        <p className={s.bylineNote}>Built for demo purposes for {SITE.school}</p>
+        <p className={s.bylineNote}>Creator of this demo project</p>
         <dl className={s.contactList}>
           <div>
             <dt>Email</dt>

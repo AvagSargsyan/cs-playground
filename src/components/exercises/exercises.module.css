@@ -49,7 +49,7 @@
 .navCurrent {
   background: var(--surface-alt);
   color: var(--ink-heading);
-  box-shadow: inset 3px 0 0 var(--module-color, var(--uwc-blue));
+  box-shadow: inset 3px 0 0 var(--module-color, var(--accent-blue));
   font-weight: 700;
 }
 .navDot {
@@ -64,12 +64,12 @@
   font-weight: 700;
 }
 .nav-solved .navDot {
-  background: var(--uwc-teal);
+  background: var(--accent-teal);
   color: #fff;
   box-shadow: none;
 }
 .nav-tried .navDot {
-  box-shadow: inset 0 0 0 2px var(--uwc-orange);
+  box-shadow: inset 0 0 0 2px var(--accent-orange);
 }
 .navLabel {
   /* Hidden visually on small screens (numbers only), but still the button's accessible name. */
@@ -97,7 +97,7 @@
 }
 .finished {
   padding: var(--space-6);
-  background: var(--uwc-teal-tint);
+  background: var(--accent-teal-tint);
   border-radius: var(--radius);
 }
 
@@ -148,16 +148,16 @@
   margin-bottom: 0;
 }
 .feedbackCorrect {
-  border-color: var(--uwc-teal);
-  background: var(--uwc-teal-tint);
+  border-color: var(--accent-teal);
+  background: var(--accent-teal-tint);
 }
 .feedbackIncorrect {
-  border-color: var(--uwc-raspberry);
-  background: var(--uwc-raspberry-tint);
+  border-color: var(--accent-raspberry);
+  background: var(--accent-raspberry-tint);
 }
 .solution {
-  border-color: var(--uwc-blue);
-  background: var(--uwc-blue-tint);
+  border-color: var(--accent-blue);
+  background: var(--accent-blue-tint);
 }
 .feedbackTitle {
   font-family: var(--font-heading);
@@ -195,12 +195,12 @@
 
 /* ---------------- Marks (never color alone: icons too) ---------------- */
 .mark-right {
-  box-shadow: inset 0 0 0 2px var(--uwc-teal) !important;
-  background: var(--uwc-teal-tint) !important;
+  box-shadow: inset 0 0 0 2px var(--accent-teal) !important;
+  background: var(--accent-teal-tint) !important;
 }
 .mark-wrong {
-  box-shadow: inset 0 0 0 2px var(--uwc-raspberry) !important;
-  background: var(--uwc-raspberry-tint) !important;
+  box-shadow: inset 0 0 0 2px var(--accent-raspberry) !important;
+  background: var(--accent-raspberry-tint) !important;
 }
 .markIcon {
   margin-left: auto;
@@ -232,11 +232,11 @@
 .choice input {
   width: 18px;
   height: 18px;
-  accent-color: var(--uwc-blue);
+  accent-color: var(--accent-blue);
   flex: none;
 }
 .choicePicked {
-  box-shadow: inset 0 0 0 2px var(--uwc-blue);
+  box-shadow: inset 0 0 0 2px var(--accent-blue);
 }
 .choiceLabel {
   flex: 1;
@@ -271,7 +271,7 @@
   font-variant-numeric: tabular-nums;
 }
 .numericField input:focus {
-  box-shadow: inset 0 0 0 2px var(--uwc-blue);
+  box-shadow: inset 0 0 0 2px var(--accent-blue);
 }
 
 /* ---------------- Select items ---------------- */
@@ -295,14 +295,14 @@
   text-align: left;
 }
 .selectItem:hover:not(:disabled) {
-  box-shadow: inset 0 0 0 2px var(--uwc-blue);
+  box-shadow: inset 0 0 0 2px var(--accent-blue);
 }
 .selectItem:disabled {
   cursor: default;
 }
 .selectItemOn {
-  box-shadow: inset 0 0 0 3px var(--uwc-blue);
-  background: var(--uwc-blue-tint);
+  box-shadow: inset 0 0 0 3px var(--accent-blue);
+  background: var(--accent-blue-tint);
 }
 
 /* ---------------- Select line ---------------- */
@@ -332,11 +332,11 @@
   font-size: 0.85rem;
 }
 .codeSelectLine:hover:not(:disabled) {
-  background: var(--uwc-blue-tint);
+  background: var(--accent-blue-tint);
 }
 .codeSelectOn {
-  border-left-color: var(--uwc-blue);
-  background: var(--uwc-blue-tint);
+  border-left-color: var(--accent-blue);
+  background: var(--accent-blue-tint);
 }
 .codeSelectNo {
   width: 2.6em;
@@ -397,7 +397,7 @@
 .dragging {
   z-index: 10;
   box-shadow:
-    inset 0 0 0 2px var(--uwc-blue),
+    inset 0 0 0 2px var(--accent-blue),
     var(--shadow-lift);
   opacity: 0.95;
 }
@@ -450,14 +450,14 @@
   padding: 0 var(--space-4);
   border: 0;
   border-radius: var(--radius-sm);
-  background: var(--uwc-blue);
+  background: var(--accent-blue);
   color: #fff;
   font-weight: 700;
   cursor: grab;
   touch-action: none;
 }
 .tokenActive {
-  outline: 3px solid var(--uwc-orange);
+  outline: 3px solid var(--accent-orange);
   outline-offset: 2px;
 }
 .slots {
@@ -488,8 +488,8 @@
   cursor: pointer;
 }
 .slotOver {
-  box-shadow: inset 0 0 0 2px var(--uwc-blue);
-  background: var(--uwc-blue-tint);
+  box-shadow: inset 0 0 0 2px var(--accent-blue);
+  background: var(--accent-blue-tint);
 }
 .slotEmpty {
   color: #646b75;

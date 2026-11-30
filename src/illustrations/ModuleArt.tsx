@@ -17,21 +17,21 @@ function SortingArt() {
           width="22"
           height={h}
           rx="5"
-          fill={i >= 4 ? 'var(--uwc-teal)' : 'var(--tile-bordo)'}
+          fill={i >= 4 ? 'var(--accent-teal)' : 'var(--tile-bordo)'}
           opacity={i >= 4 ? 1 : 0.3 + i * 0.16}
         />
       ))}
       <path
         d="M98 18 q 30 -12 60 0"
         fill="none"
-        stroke="var(--uwc-orange)"
+        stroke="var(--accent-orange)"
         strokeWidth="3"
         strokeLinecap="round"
       />
       <path
         d="M151 12 l 8 6 -10 3"
         fill="none"
-        stroke="var(--uwc-orange)"
+        stroke="var(--accent-orange)"
         strokeWidth="3"
         strokeLinecap="round"
         strokeLinejoin="round"
@@ -60,8 +60,8 @@ function SearchArt() {
               width="26"
               height="26"
               rx="6"
-              fill={mid ? 'var(--uwc-orange)' : '#fff'}
-              stroke={mid ? 'var(--uwc-orange)' : 'var(--tile-green)'}
+              fill={mid ? 'var(--accent-orange)' : '#fff'}
+              stroke={mid ? 'var(--accent-orange)' : 'var(--tile-green)'}
               strokeWidth="1.5"
             />
             <text
@@ -85,7 +85,7 @@ function SearchArt() {
         fontSize="10"
         fontWeight="700"
         fontFamily={FONT}
-        fill="var(--uwc-orange)"
+        fill="var(--accent-orange)"
       >
         middle
       </text>
@@ -111,8 +111,8 @@ function RecursionArt() {
           width={136 - i * 28}
           height={102 - i * 22}
           rx={10 - i * 1.5}
-          fill={i === 4 ? 'var(--uwc-teal)' : 'none'}
-          stroke={i === 4 ? 'var(--uwc-teal)' : 'var(--tile-purple)'}
+          fill={i === 4 ? 'var(--accent-teal)' : 'none'}
+          stroke={i === 4 ? 'var(--accent-teal)' : 'var(--tile-purple)'}
           strokeWidth="2.5"
           opacity={i === 4 ? 1 : 0.35 + i * 0.16}
         />

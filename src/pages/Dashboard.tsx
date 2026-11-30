@@ -20,8 +20,7 @@ function Intro() {
         lesson takes about 30 to 45 minutes, and your progress is saved as you go.
       </p>
       <p className={s.author}>
-        Built by {SITE.author} for demo purposes for {SITE.school}.{' '}
-        <Link to="/about">About this demo</Link>
+        A demo project by {SITE.author}. <Link to="/about">About this demo</Link>
       </p>
     </section>
   )

@@ -226,12 +226,12 @@ export function GrowthChart() {
       >
         Comparisons
       </text>
-      <polyline points={linear} fill="none" stroke="var(--uwc-raspberry)" strokeWidth="3" />
-      <polyline points={binary} fill="none" stroke="var(--uwc-teal)" strokeWidth="3" />
-      <text x={x(40)} y={y(46)} fontSize="12" fontWeight="700" fill="var(--uwc-raspberry)">
+      <polyline points={linear} fill="none" stroke="var(--accent-raspberry)" strokeWidth="3" />
+      <polyline points={binary} fill="none" stroke="var(--accent-teal)" strokeWidth="3" />
+      <text x={x(40)} y={y(46)} fontSize="12" fontWeight="700" fill="var(--accent-raspberry)">
         Linear Search: n
       </text>
-      <text x={x(30)} y={y(12)} fontSize="12" fontWeight="700" fill="var(--uwc-teal)">
+      <text x={x(30)} y={y(12)} fontSize="12" fontWeight="700" fill="var(--accent-teal)">
         Binary Search: about log₂ n
       </text>
     </svg>

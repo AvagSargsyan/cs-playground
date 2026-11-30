@@ -43,7 +43,7 @@
 }
 .scrubber input {
   flex: 1;
-  accent-color: var(--uwc-blue);
+  accent-color: var(--accent-blue);
   min-height: 36px;
 }
 .stepCount {
@@ -72,18 +72,18 @@
   display: flex;
   align-items: center;
   padding: var(--space-3) var(--space-4);
-  border-left: 4px solid var(--uwc-blue);
-  background: var(--uwc-blue-tint);
+  border-left: 4px solid var(--accent-blue);
+  background: var(--accent-blue-tint);
   font-weight: 500;
   color: var(--ink-heading);
 }
 .message-success {
-  border-color: var(--uwc-teal);
-  background: var(--uwc-teal-tint);
+  border-color: var(--accent-teal);
+  background: var(--accent-teal-tint);
 }
 .message-error {
-  border-color: var(--uwc-raspberry);
-  background: var(--uwc-raspberry-tint);
+  border-color: var(--accent-raspberry);
+  background: var(--accent-raspberry-tint);
 }
 
 /* ---------------- Panels ---------------- */
@@ -127,7 +127,7 @@
   font-variant-numeric: tabular-nums;
 }
 .statEmphasis dd {
-  color: var(--uwc-blue);
+  color: var(--accent-blue);
 }
 .hint {
   cursor: help;
@@ -194,8 +194,8 @@
   min-width: max-content;
 }
 .codeLineActive {
-  background: var(--uwc-orange-tint);
-  border-left-color: var(--uwc-orange);
+  background: var(--accent-orange-tint);
+  border-left-color: var(--accent-orange);
 }
 .lineNo {
   flex: none;

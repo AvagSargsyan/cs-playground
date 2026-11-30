@@ -203,8 +203,8 @@ export function PlatesArt() {
               cy={y}
               rx="110"
               ry="16"
-              fill={top ? 'var(--uwc-teal-tint)' : '#fff'}
-              stroke={top ? 'var(--uwc-teal)' : '#cfcac0'}
+              fill={top ? 'var(--accent-teal-tint)' : '#fff'}
+              stroke={top ? 'var(--accent-teal)' : '#cfcac0'}
               strokeWidth="2"
             />
             <text
@@ -220,11 +220,23 @@ export function PlatesArt() {
           </g>
         )
       })}
-      <path d="M300 60 v-30 h40" fill="none" stroke="var(--uwc-blue)" strokeWidth="2.5" />
-      <text x="346" y="35" fontSize="13" fontFamily="Inter, sans-serif" fill="var(--uwc-blue-dark)">
+      <path d="M300 60 v-30 h40" fill="none" stroke="var(--accent-blue)" strokeWidth="2.5" />
+      <text
+        x="346"
+        y="35"
+        fontSize="13"
+        fontFamily="Inter, sans-serif"
+        fill="var(--accent-blue-dark)"
+      >
         new call:
       </text>
-      <text x="346" y="51" fontSize="13" fontFamily="Inter, sans-serif" fill="var(--uwc-blue-dark)">
+      <text
+        x="346"
+        y="51"
+        fontSize="13"
+        fontFamily="Inter, sans-serif"
+        fill="var(--accent-blue-dark)"
+      >
         on top
       </text>
       <path d="M300 92 h40" fill="none" stroke="var(--tile-purple)" strokeWidth="2.5" />

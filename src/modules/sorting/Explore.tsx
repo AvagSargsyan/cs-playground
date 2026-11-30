@@ -32,7 +32,7 @@ const SORT_LEGEND: LegendItem[] = [
   { label: 'Comparing', swatch: <Swatch color="var(--state-compare)" symbol="▲" /> },
   { label: 'Swapping / writing', swatch: <Swatch color="var(--state-swap)" symbol="⇄" /> },
   { label: 'Sorted', swatch: <Swatch color="var(--state-sorted)" symbol="✓" /> },
-  { label: 'Smallest/largest so far', swatch: <Swatch color="var(--uwc-blue)" symbol="◆" /> },
+  { label: 'Smallest/largest so far', swatch: <Swatch color="var(--accent-blue)" symbol="◆" /> },
   { label: 'Being merged', swatch: <Swatch color="#d9c6db" symbol="┆" /> },
   { label: 'Active section', swatch: <Swatch color="var(--state-active)" symbol="⌴" /> },
 ]

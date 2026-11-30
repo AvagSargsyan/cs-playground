@@ -146,9 +146,9 @@ export function SearchLegend() {
     <Legend
       items={[
         { label: 'Search range (L to R)', swatch: <span className={s.swatchRange} /> },
-        { label: 'Middle (M)', swatch: <Swatch color="var(--uwc-orange)" symbol="M" /> },
+        { label: 'Middle (M)', swatch: <Swatch color="var(--accent-orange)" symbol="M" /> },
         { label: 'Ruled out', swatch: <Swatch color="" hatch /> },
-        { label: 'Found', swatch: <Swatch color="var(--uwc-teal)" symbol="✓" /> },
+        { label: 'Found', swatch: <Swatch color="var(--accent-teal)" symbol="✓" /> },
       ]}
     />
   )

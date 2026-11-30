@@ -57,11 +57,11 @@
     border-color 0.15s ease;
 }
 .toc a:hover {
-  color: var(--uwc-blue);
+  color: var(--accent-blue);
 }
 .toc a.tocActive {
-  color: var(--module-color, var(--uwc-blue));
-  border-left-color: var(--module-color, var(--uwc-blue));
+  color: var(--module-color, var(--accent-blue));
+  border-left-color: var(--module-color, var(--accent-blue));
   font-weight: 600;
 }
 .endHint {
@@ -82,7 +82,7 @@
   margin: 0 0 var(--space-1);
   font-size: 0.85rem;
   font-weight: 600;
-  color: var(--module-color, var(--uwc-teal));
+  color: var(--module-color, var(--accent-teal));
 }
 .sectionTitle {
   font-size: clamp(1.45rem, 3vw, 1.9rem);
@@ -184,7 +184,7 @@
 .example {
   padding: var(--space-3) var(--space-4);
   background: var(--surface-alt);
-  border-left: 3px solid var(--module-color, var(--uwc-blue));
+  border-left: 3px solid var(--module-color, var(--accent-blue));
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
 }
 .exampleTitle {
@@ -258,7 +258,7 @@
 .notes dt {
   font-family: var(--font-code);
   font-size: 0.8rem;
-  color: var(--uwc-blue-dark);
+  color: var(--accent-blue-dark);
   font-weight: 700;
 }
 .notes dd {
@@ -271,13 +271,13 @@
   padding: var(--space-4) var(--space-5);
   border-radius: var(--radius);
   background: var(--surface);
-  box-shadow: inset 0 0 0 2px var(--uwc-blue-tint);
+  box-shadow: inset 0 0 0 2px var(--accent-blue-tint);
 }
 .checkTitle {
   margin: 0 0 var(--space-1);
   font-size: 0.85rem;
   font-weight: 600;
-  color: var(--uwc-blue);
+  color: var(--accent-blue);
 }
 .checkQuestion {
   font-weight: 500;
@@ -303,16 +303,16 @@
   cursor: default;
 }
 .checkPicked {
-  box-shadow: inset 0 0 0 2px var(--uwc-blue);
-  background: var(--uwc-blue-tint);
+  box-shadow: inset 0 0 0 2px var(--accent-blue);
+  background: var(--accent-blue-tint);
 }
 .checkRight {
-  box-shadow: inset 0 0 0 2px var(--uwc-teal);
-  background: var(--uwc-teal-tint);
+  box-shadow: inset 0 0 0 2px var(--accent-teal);
+  background: var(--accent-teal-tint);
 }
 .checkWrong {
-  box-shadow: inset 0 0 0 2px var(--uwc-raspberry);
-  background: var(--uwc-raspberry-tint);
+  box-shadow: inset 0 0 0 2px var(--accent-raspberry);
+  background: var(--accent-raspberry-tint);
 }
 .checkFeedback {
   padding: var(--space-3) var(--space-4);
@@ -320,16 +320,16 @@
   font-size: 0.95rem;
 }
 .checkFeedbackRight {
-  background: var(--uwc-teal-tint);
+  background: var(--accent-teal-tint);
 }
 .checkFeedbackWrong {
-  background: var(--uwc-raspberry-tint);
+  background: var(--accent-raspberry-tint);
 }
 .linkButton {
   padding: 0;
   border: 0;
   background: none;
-  color: var(--uwc-blue);
+  color: var(--accent-blue);
   text-decoration: underline;
   cursor: pointer;
   font-size: inherit;
@@ -377,7 +377,7 @@
   background: var(--surface);
 }
 .field input[type='range'] {
-  accent-color: var(--uwc-blue);
+  accent-color: var(--accent-blue);
   min-height: 38px;
 }
 .playground {
@@ -441,7 +441,7 @@
   display: grid;
   gap: 2px;
   padding-left: var(--space-3);
-  border-left: 3px solid var(--module-color, var(--uwc-teal));
+  border-left: 3px solid var(--module-color, var(--accent-teal));
 }
 .refTitle {
   font-weight: 600;

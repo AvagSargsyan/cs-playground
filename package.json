@@ -48,7 +48,7 @@
     "vite": "^8.3.6",
     "vitest": "^5.1.2"
   },
-  "description": "CS Playground: interactive computer science lessons. A demo prepared for a UWC Dilijan application.",
+  "description": "CS Playground: interactive computer science lessons. A demo project.",
   "author": "Avag Sargsyan",
   "license": "MIT",
   "engines": {

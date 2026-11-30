@@ -27,13 +27,13 @@ test.describe('every page loads', () => {
   }
 })
 
-test('every page says it is a demo by the author and not an official UWC site', async ({
-  page,
-}) => {
+test('every page says it is a demo project by the author', async ({ page }) => {
   for (const path of ['/', '/sorting/learn', '/about']) {
     await page.goto(path)
     await expect(page.locator('header')).toContainText('Demo by Avag Sargsyan')
-    await expect(page.locator('footer')).toContainText('Not an official UWC Dilijan website')
+    await expect(page.locator('footer')).toContainText(
+      'CS Playground is a demo project by Avag Sargsyan.',
+    )
   }
 })
 

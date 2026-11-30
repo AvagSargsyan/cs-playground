@@ -1,23 +1,23 @@
 /*
- * Design tokens. Colors follow the UWC Dilijan palette: white pages, UWC blue as the main accent,
+ * Design tokens. White pages with blue as the main accent,
  * navy for text, and teal, raspberry and orange for algorithm states. Typography (Lexend and
  * Noto Sans, which also covers Armenian) and layout are CS Playground's own.
  */
 :root {
-  /* Accents (UWC Dilijan palette) */
-  --uwc-blue: #0064a7;
-  --uwc-blue-dark: #004f84;
-  --uwc-blue-tint: #e8f1f8;
-  --uwc-teal: #00807b;
-  --uwc-teal-tint: #e3f3f1;
-  --uwc-orange: #f45b21;
-  --uwc-orange-tint: #fff0e8;
+  /* Accent colors */
+  --accent-blue: #0064a7;
+  --accent-blue-dark: #004f84;
+  --accent-blue-tint: #e8f1f8;
+  --accent-teal: #00807b;
+  --accent-teal-tint: #e3f3f1;
+  --accent-orange: #f45b21;
+  --accent-orange-tint: #fff0e8;
   /* Orange is too light for text; use this darker shade for orange-coloured words. */
   --text-orange: #b23d0c;
   /* Text on an orange background: near-black (navy is just under 4.5:1 there). */
   --on-orange: #111418;
-  --uwc-raspberry: #c83461;
-  --uwc-raspberry-tint: #fbe9ef;
+  --accent-raspberry: #c83461;
+  --accent-raspberry-tint: #fbe9ef;
 
   --tile-bordo: #901c45;
   --tile-green: #00918b;
@@ -41,23 +41,23 @@
   --navy: #0e2a47;
 
   /* Semantic */
-  --color-link: var(--uwc-blue);
-  --color-success: var(--uwc-teal);
-  --color-success-bg: var(--uwc-teal-tint);
-  --color-error: var(--uwc-raspberry);
-  --color-error-bg: var(--uwc-raspberry-tint);
-  --focus-ring: var(--uwc-blue);
+  --color-link: var(--accent-blue);
+  --color-success: var(--accent-teal);
+  --color-success-bg: var(--accent-teal-tint);
+  --color-error: var(--accent-raspberry);
+  --color-error-bg: var(--accent-raspberry-tint);
+  --focus-ring: var(--accent-blue);
 
   /* Algorithm visual states (same in every module, §2.1) */
   --state-default: #9fc2dc;
-  --state-active: var(--uwc-blue);
-  --state-compare: var(--uwc-orange);
-  --state-swap: var(--uwc-raspberry);
+  --state-active: var(--accent-blue);
+  --state-compare: var(--accent-orange);
+  --state-swap: var(--accent-raspberry);
   --state-merge: var(--tile-purple);
-  --state-sorted: var(--uwc-teal);
-  --state-mid: var(--uwc-orange);
+  --state-sorted: var(--accent-teal);
+  --state-mid: var(--accent-orange);
   --state-eliminated: var(--muted);
-  --state-base: var(--uwc-teal);
+  --state-base: var(--accent-teal);
 
   /* Module identity */
   --module-sorting: var(--tile-bordo);

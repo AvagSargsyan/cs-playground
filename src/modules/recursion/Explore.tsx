@@ -112,7 +112,7 @@ export default function Explore({ moduleId }: { moduleId: ModuleId }) {
           items={[
             {
               label: 'Running',
-              swatch: <Swatch color="var(--uwc-blue)" symbol={STATUS_META.calling.icon} />,
+              swatch: <Swatch color="var(--accent-blue)" symbol={STATUS_META.calling.icon} />,
             },
             {
               label: 'Waiting for a call',

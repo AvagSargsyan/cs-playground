@@ -5,7 +5,7 @@ const FILL: Record<BarStatus, string> = {
   default: 'var(--state-default)',
   compare: 'var(--state-compare)',
   swap: 'var(--state-swap)',
-  candidate: 'var(--uwc-blue)',
+  candidate: 'var(--accent-blue)',
   sorted: 'var(--state-sorted)',
   merge: '#d9c6db',
 }
